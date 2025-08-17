@@ -1,0 +1,189 @@
+
+{{ define "main" }}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <h1>{{ .Site.Params.role }}</h1>
+      <p class="tagline">{{ .Site.Params.tagline }}</p>
+      <div class="cta">
+        <a class="btn primary" href="{{ .Site.Params.portfolio_url }}">View Portfolio</a>
+        <a class="btn" href="{{ .Site.Params.resume_url }}">Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="avatar">
+        <img src="/img/profile.jpg" alt="Profile photo">
+        <span class="badge">{{ .Site.Params.years_experience }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>About Me</h2>
+    <p class="center intro">Passionate product manager with a track record of launching successful digital products and driving business growth through strategic product decisions.</p>
+    <div class="cards3">
+      <div class="card">
+        <div class="icon">💡</div>
+        <h3>Product Strategy</h3>
+        <p>Developing comprehensive product roadmaps and go-to-market strategies that align with business objectives.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🧪</div>
+        <h3>User Research</h3>
+        <p>Conducting user interviews, surveys, and usability testing to inform product decisions with real user insights.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Data Analytics</h3>
+        <p>Leveraging analytics tools and KPIs to measure product performance and drive continuous improvement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="section">
+  <div class="container">
+    <h2>Professional Experience</h2>
+
+    <div class="experience">
+      <div class="exp-item">
+        <div class="exp-header">
+          <div>
+            <h3>Senior Product Manager</h3>
+            <div class="company">TechCorp Solutions</div>
+          </div>
+          <div class="time">2021 – Present</div>
+        </div>
+        <ul>
+          <li>Led product development for 3 major features, increasing user engagement by 40%.</li>
+          <li>Managed cross-functional teams of 12+ engineers, designers, and marketers.</li>
+          <li>Implemented data-driven product decisions resulting in 25% revenue growth.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <div>
+            <h3>Product Manager</h3>
+            <div class="company">StartupXYZ</div>
+          </div>
+          <div class="time">2019 – 2021</div>
+        </div>
+        <ul>
+          <li>Launched mobile app from concept to market in 8 months.</li>
+          <li>Conducted user research with 500+ participants to validate product-market fit.</li>
+          <li>Collaborated with stakeholders to define product vision and strategy.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="section">
+  <div class="container">
+    <h2>Portfolio Samples</h2>
+    <div class="cards4">
+      <a class="card link" href="#" data-open="open-roadmap" aria-label="Product Roadmap">
+        <div class="icon">🗺️</div>
+        <h3>Product Roadmap</h3>
+        <p>Strategic quarterly roadmap for mobile app development</p>
+        <span class="more">View Sample →</span>
+      </a>
+      <a class="card link" href="#" data-open="open-personas" aria-label="User Personas">
+        <div class="icon">🧑‍🤝‍🧑</div>
+        <h3>User Personas</h3>
+        <p>Detailed user personas based on research and data</p>
+        <span class="more">View Sample →</span>
+      </a>
+      <a class="card link" href="#" data-open="open-prd" aria-label="PRD Sample">
+        <div class="icon">📄</div>
+        <h3>PRD Sample</h3>
+        <p>Comprehensive product requirements document</p>
+        <span class="more">View Sample →</span>
+      </a>
+      <a class="card link" href="#" data-open="open-wireframes" aria-label="Wireframes">
+        <div class="icon">🧩</div>
+        <h3>Wireframes</h3>
+        <p>Low and high-fidelity wireframe examples</p>
+        <span class="more">View Sample →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div id="modals">
+  {{/* Product Roadmap Modal */}}
+  <div class="modal" id="modal-roadmap" aria-hidden="true" role="dialog">
+    <div class="modal-content" role="document">
+      <button class="modal-close" data-modal-close>×</button>
+      <h3>Product Roadmap</h3>
+      <p>Strategic quarterly roadmap aligning business objectives with delivery. Includes OKRs, dependency mapping, and milestone tracking.</p>
+      <img src="/img/portfolio-roadmap.jpg" alt="Roadmap Screenshot">
+    </div>
+  </div>
+
+  {{/* User Personas Modal */}}
+  <div class="modal" id="modal-personas" aria-hidden="true" role="dialog">
+    <div class="modal-content" role="document">
+      <button class="modal-close" data-modal-close>×</button>
+      <h3>User Personas</h3>
+      <p>Three evidence-based personas synthesized from interviews (n=24), analytics, and JTBD surveys. Includes goals, pains, scenarios.</p>
+      <img src="/img/portfolio-personas.jpg" alt="User Personas Screenshot">
+    </div>
+  </div>
+
+  {{/* PRD Modal */}}
+  <div class="modal" id="modal-prd" aria-hidden="true" role="dialog">
+    <div class="modal-content" role="document">
+      <button class="modal-close" data-modal-close>×</button>
+      <h3>Product Requirements Document (PRD)</h3>
+      <p>End-to-end PRD with scope, acceptance criteria, success metrics, and non-functional requirements. Version-controlled and traceable.</p>
+      <img src="/img/portfolio-prd.jpg" alt="PRD Screenshot">
+    </div>
+  </div>
+
+  {{/* Wireframes Modal */}}
+  <div class="modal" id="modal-wireframes" aria-hidden="true" role="dialog">
+    <div class="modal-content" role="document">
+      <button class="modal-close" data-modal-close>×</button>
+      <h3>Wireframes</h3>
+      <p>Low- and high-fidelity flows covering onboarding, dashboard, and settings. Built to validate IA, copy, and UX patterns.</p>
+      <img src="/img/portfolio-wireframes.jpg" alt="Wireframes Screenshot">
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const openers = {
+      'open-roadmap': 'modal-roadmap',
+      'open-personas': 'modal-personas',
+      'open-prd': 'modal-prd',
+      'open-wireframes': 'modal-wireframes'
+    };
+    Object.keys(openers).forEach(id => {
+      document.querySelectorAll('[data-open="'+id+'"]').forEach(el => {
+        el.addEventListener('click', e => {
+          e.preventDefault();
+          document.getElementById(openers[id]).setAttribute('aria-hidden', 'false');
+          document.body.classList.add('modal-open');
+        });
+      });
+    });
+    document.querySelectorAll('[data-modal-close]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.modal').setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+      });
+    });
+    document.querySelectorAll('.modal').forEach(m => {
+      m.addEventListener('click', (e) => {
+        if(e.target === m){ m.setAttribute('aria-hidden','true'); document.body.classList.remove('modal-open'); }
+      });
+    });
+  });
+</script>
+
+{{ end }}

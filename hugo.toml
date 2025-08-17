@@ -1,0 +1,41 @@
+
+baseURL = "http://localhost:1313/"
+languageCode = "en-us"
+title = "Alex Johnson"
+theme = "ananke"
+enableRobotsTXT = true
+
+[params]
+name = "Alex Johnson"
+role = "Product Manager & Strategic Innovator"
+tagline = "Transforming ideas into successful products through data-driven decisions and user-centered design."
+years_experience = "45y"
+
+portfolio_url = "#portfolio"
+resume_url = "#resume"
+
+email = "alex.johnson@email.com"
+phone = "+1 (555) 123-4567"
+linkedin = "https://www.linkedin.com/in/alexjohnson"
+
+[menu]
+  [[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 10
+  [[menu.main]]
+  name = "About"
+  url = "#about"
+  weight = 20
+  [[menu.main]]
+  name = "Resume"
+  url = "#resume"
+  weight = 30
+  [[menu.main]]
+  name = "Portfolio"
+  url = "#portfolio"
+  weight = 40
+  [[menu.main]]
+  name = "Contact"
+  url = "#contact"
+  weight = 50
